@@ -6,50 +6,81 @@
   <title>Miguel Ángel Lanau</title>
   <meta name="description" content="Miguel Ángel Lanau, backend developer based in Barbastro (Huesca), Spain.">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
-  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
-  <main>
-    <img class="avatar" id="avatar" src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau" width="120" height="120" title="Go on, click me">
-    <h1>Hi, I'm Miguel Ángel <span class="wave">👋</span></h1>
-    <p class="location">📍 Barbastro (Huesca), Spain</p>
+  <div class="page">
+    <header class="topbar">
+      <span>michilanau<span class="cursor">_</span></span>
+      <span>Barbastro, ES · <time id="clock">--:--</time></span>
+    </header>
 
-    <p class="bio">
-      Backend developer who builds things with <strong>Java</strong> and <strong>Spring Boot</strong>,
-      keeps the domain clean with <strong>hexagonal architecture</strong> and <strong>DDD</strong>,
-      and ships it all inside <strong>Docker</strong> containers.
-      Lately learning DevOps, one broken deploy at a time.
-    </p>
+    <section class="hero">
+      <img class="avatar" id="avatar" src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau" width="88" height="88" title="Go on, click me">
+      <h1>Miguel Ángel<br>Lanau <em>writes backends</em></h1>
+      <p class="lead">
+        and keeps them tidy. Java, Spring Boot, hexagonal architecture and a healthy
+        obsession with clean domains. Currently learning DevOps, one broken deploy at a time.
+      </p>
+    </section>
 
-    <ul class="facts">
-      <li>🏆 1st prize at the HackEPS 2023 dailyHack (Lleida)</li>
-      <li>🌱 Building an app so my plants stop dying</li>
-      <li>🎮 Side projects with games, bots and anything that sounds fun</li>
-    </ul>
+    <section class="grid">
+      <article class="card card-trophy">
+        <span class="label">Hackathons</span>
+        <p class="big">#1</p>
+        <p>prize at the HackEPS 2023 dailyHack in Lleida, with a hand recognition solution.</p>
+      </article>
 
-    <ul class="stack">
-      <li>Java</li>
-      <li>Spring Boot</li>
-      <li>Kotlin</li>
-      <li>Docker</li>
-      <li>React</li>
-      <li>Linux</li>
-    </ul>
+      <article class="card card-plants">
+        <span class="label">Side quest</span>
+        <p class="emoji">🌱</p>
+        <p>Building a Kotlin Multiplatform app so my plants finally stop dying.</p>
+      </article>
 
-    <nav>
-      <a href="https://github.com/michilanau">GitHub</a>
-      <a href="https://www.linkedin.com/in/miguel-angel-lanau-murillo/">LinkedIn</a>
-    </nav>
-  </main>
+      <article class="card card-fun">
+        <span class="label">Also</span>
+        <p>Games, Discord bots and any idea that sounds fun at 1&nbsp;a.m.</p>
+      </article>
 
-  <footer>Made with plain HTML, CSS and too much coffee ☕</footer>
+      <article class="card card-stack">
+        <span class="label">Toolbox</span>
+        <ul class="chips">
+          <li>Java</li>
+          <li>Spring Boot</li>
+          <li>Kotlin</li>
+          <li>Docker</li>
+          <li>React</li>
+          <li>Linux</li>
+          <li>DDD</li>
+        </ul>
+      </article>
+
+      <article class="card card-contact">
+        <span class="label">Say hi</span>
+        <a href="https://www.linkedin.com/in/miguel-angel-lanau-murillo/">LinkedIn <span>↗</span></a>
+        <a href="https://github.com/michilanau">GitHub <span>↗</span></a>
+      </article>
+    </section>
+
+    <footer>Made with plain HTML, CSS and too much coffee ☕</footer>
+  </div>
 
   <script>
-    document.getElementById("avatar").addEventListener("click", (e) => {
-      e.target.classList.remove("spin");
-      void e.target.offsetWidth;
-      e.target.classList.add("spin");
+    const avatar = document.getElementById("avatar");
+    avatar.addEventListener("click", () => {
+      avatar.classList.remove("spin");
+      void avatar.offsetWidth;
+      avatar.classList.add("spin");
     });
+
+    const clock = document.getElementById("clock");
+    const fmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
+    const tick = () => (clock.textContent = fmt.format(new Date()));
+    tick();
+    setInterval(tick, 10000);
   </script>
 </body>
 </html>
