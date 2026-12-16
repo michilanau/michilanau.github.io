@@ -4,17 +4,51 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Miguel Ángel Lanau</title>
-  <meta name="description" content="Miguel Ángel Lanau, software developer based in Barbastro (Huesca), Spain.">
+  <meta name="description" content="Miguel Ángel Lanau, backend developer based in Barbastro (Huesca), Spain.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <main>
-    <img class="avatar" src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau" width="120" height="120">
-    <h1>Miguel Ángel Lanau</h1>
-    <p class="location">Barbastro (Huesca), Spain</p>
+    <img class="avatar" id="avatar" src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau" width="120" height="120" title="Go on, click me">
+    <h1>Hi, I'm Miguel Ángel <span class="wave">👋</span></h1>
+    <p class="location">📍 Barbastro (Huesca), Spain</p>
+
+    <p class="bio">
+      Backend developer who builds things with <strong>Java</strong> and <strong>Spring Boot</strong>,
+      keeps the domain clean with <strong>hexagonal architecture</strong> and <strong>DDD</strong>,
+      and ships it all inside <strong>Docker</strong> containers.
+      Lately learning DevOps, one broken deploy at a time.
+    </p>
+
+    <ul class="facts">
+      <li>🏆 1st prize at the HackEPS 2023 dailyHack (Lleida)</li>
+      <li>🌱 Building an app so my plants stop dying</li>
+      <li>🎮 Side projects with games, bots and anything that sounds fun</li>
+    </ul>
+
+    <ul class="stack">
+      <li>Java</li>
+      <li>Spring Boot</li>
+      <li>Kotlin</li>
+      <li>Docker</li>
+      <li>React</li>
+      <li>Linux</li>
+    </ul>
+
     <nav>
       <a href="https://github.com/michilanau">GitHub</a>
     </nav>
   </main>
+
+  <footer>Made with plain HTML, CSS and too much coffee ☕</footer>
+
+  <script>
+    document.getElementById("avatar").addEventListener("click", (e) => {
+      e.target.classList.remove("spin");
+      void e.target.offsetWidth;
+      e.target.classList.add("spin");
+    });
+  </script>
 </body>
 </html>
