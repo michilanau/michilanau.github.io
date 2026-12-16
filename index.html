@@ -7,21 +7,33 @@
   <meta name="description" content="Miguel Ángel Lanau, software developer based in Barbastro (Huesca), Spain.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
-  <main>
-    <img src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau" width="96" height="96">
-    <h1>Miguel Ángel Lanau</h1>
-    <p>
-      I'm a software developer from Barbastro (Huesca), Spain.
-      In my free time I like building small projects, just for the fun of it.
-    </p>
-    <p>
-      <a href="https://github.com/michilanau">GitHub</a> ·
-      <a href="https://www.linkedin.com/in/miguel-angel-lanau-murillo/">LinkedIn</a>
-    </p>
-  </main>
+  <div class="window">
+    <div class="bar">
+      <i></i><i></i><i></i>
+      <span>michilanau@barbastro: ~</span>
+    </div>
+    <main class="body">
+      <img src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau">
+      <div>
+        <p><span class="prompt">$</span> whoami</p>
+        <h1>Miguel Ángel Lanau</h1>
+
+        <p><span class="prompt">$</span> cat bio.txt</p>
+        <p>Software developer from Barbastro, Spain. In my free time I build small projects just for the fun of it.</p>
+
+        <p><span class="prompt">$</span> ls links/</p>
+        <p>
+          <a href="https://github.com/michilanau">github</a>&nbsp;&nbsp;
+          <a href="https://www.linkedin.com/in/miguel-angel-lanau-murillo/">linkedin</a>
+        </p>
+
+        <p><span class="prompt">$</span> <span class="muted">_</span></p>
+      </div>
+    </main>
+  </div>
 </body>
 </html>
