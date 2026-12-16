@@ -4,83 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Miguel Ángel Lanau</title>
-  <meta name="description" content="Miguel Ángel Lanau, backend developer based in Barbastro (Huesca), Spain.">
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👋</text></svg>">
+  <meta name="description" content="Miguel Ángel Lanau, software developer based in Barbastro (Huesca), Spain.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-  <div class="page">
-    <header class="topbar">
-      <span>michilanau<span class="cursor">_</span></span>
-      <span>Barbastro, ES · <time id="clock">--:--</time></span>
-    </header>
-
-    <section class="hero">
-      <img class="avatar" id="avatar" src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau" width="88" height="88" title="Go on, click me">
-      <h1>Miguel Ángel<br>Lanau <em>writes backends</em></h1>
-      <p class="lead">
-        and keeps them tidy. Java, Spring Boot, hexagonal architecture and a healthy
-        obsession with clean domains. Currently learning DevOps, one broken deploy at a time.
-      </p>
-    </section>
-
-    <section class="grid">
-      <article class="card card-trophy">
-        <span class="label">Hackathons</span>
-        <p class="big">#1</p>
-        <p>prize at the HackEPS 2023 dailyHack in Lleida, with a hand recognition solution.</p>
-      </article>
-
-      <article class="card card-plants">
-        <span class="label">Side quest</span>
-        <p class="emoji">🌱</p>
-        <p>Building a Kotlin Multiplatform app so my plants finally stop dying.</p>
-      </article>
-
-      <article class="card card-fun">
-        <span class="label">Also</span>
-        <p>Games, Discord bots and any idea that sounds fun at 1&nbsp;a.m.</p>
-      </article>
-
-      <article class="card card-stack">
-        <span class="label">Toolbox</span>
-        <ul class="chips">
-          <li>Java</li>
-          <li>Spring Boot</li>
-          <li>Kotlin</li>
-          <li>Docker</li>
-          <li>React</li>
-          <li>Linux</li>
-          <li>DDD</li>
-        </ul>
-      </article>
-
-      <article class="card card-contact">
-        <span class="label">Say hi</span>
-        <a href="https://www.linkedin.com/in/miguel-angel-lanau-murillo/">LinkedIn <span>↗</span></a>
-        <a href="https://github.com/michilanau">GitHub <span>↗</span></a>
-      </article>
-    </section>
-
-    <footer>Made with plain HTML, CSS and too much coffee ☕</footer>
-  </div>
-
-  <script>
-    const avatar = document.getElementById("avatar");
-    avatar.addEventListener("click", () => {
-      avatar.classList.remove("spin");
-      void avatar.offsetWidth;
-      avatar.classList.add("spin");
-    });
-
-    const clock = document.getElementById("clock");
-    const fmt = new Intl.DateTimeFormat("en-GB", { hour: "2-digit", minute: "2-digit", timeZone: "Europe/Madrid" });
-    const tick = () => (clock.textContent = fmt.format(new Date()));
-    tick();
-    setInterval(tick, 10000);
-  </script>
+  <main>
+    <img src="https://github.com/michilanau.png" alt="Miguel Ángel Lanau" width="96" height="96">
+    <h1>Miguel Ángel Lanau</h1>
+    <p>
+      I'm a software developer from Barbastro (Huesca), Spain.
+      In my free time I like building small projects, just for the fun of it.
+    </p>
+    <p>
+      <a href="https://github.com/michilanau">GitHub</a> ·
+      <a href="https://www.linkedin.com/in/miguel-angel-lanau-murillo/">LinkedIn</a>
+    </p>
+  </main>
 </body>
 </html>
